@@ -45,3 +45,5 @@ update_withdraw_permissions
 update_maintenance_flag
 update_witness_schedule
 (optionally) apply_debug_updates
+
+To research: Find out where the secondary indexes are updated. Still a mystery. My guess is that it is within the transaction loop.
