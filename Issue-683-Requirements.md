@@ -32,18 +32,18 @@ The with_skip_flags saves off the normal skip flags, and calls the lambda. The d
 the _apply_block method loops through the transactions of the block, and applies them. It then calls several methods that update summary data, data objects, optionally perform chain maintenance, etc.
 
 These methods are:
-update_global_dynamic_data
-update_signing_witnesses
-update_last_irreversible_block
-(optionally) perform_chain_maintenance
-create_block_summary
-clear_expired_transactions
-clear_expired_proposals
-clear_expired_orders
-update_expired_feeds
-update_withdraw_permissions
-update_maintenance_flag
-update_witness_schedule
-(optionally) apply_debug_updates
+* update_global_dynamic_data
+* update_signing_witnesses
+* update_last_irreversible_block
+* (optionally) perform_chain_maintenance (does do stuff with account index in call to ``perform_account_maintenance``)
+* create_block_summary
+* clear_expired_transactions
+* clear_expired_proposals
+* clear_expired_orders
+* update_expired_feeds
+* update_withdraw_permissions
+* update_maintenance_flag
+* update_witness_schedule
+* (optionally) apply_debug_updates
 
-To research: Find out where the secondary indexes are updated. Still a mystery. My guess is that it is within the transaction loop.
+To research: Find out all areas where the secondary indexes are updated. 
