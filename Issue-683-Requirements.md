@@ -13,6 +13,8 @@ The account_index has 2 secondary indexes
 The proposal_index has 1 secondary index
 1. required_approval_index
 
+The new grouped_orders plugin has an index with a secondary index called ``limit_order_group_index``.
+
 These indexes are kept updated during the replay process. These indexes should be generated from the current chain state, and not constantly updated during the replay process. Making this change will result in a faster replay process.
 
 Changes required:
